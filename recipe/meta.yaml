@@ -1,18 +1,18 @@
 {% set name = "binapy" %}
-{% set version = "0.8.0" %}
+{% set version = "0.9.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/binapy-{{ version }}.tar.gz
-  sha256: 570c5098d42f037ffb3d2e563998f3cff69ad25ca1f43f9c3815432dccd08233
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/binapy-{{ version }}.tar.gz
+  sha256: 770ac8253de7d7230d351eb18ae7864fc2b59c02caf103496f9b3456d106c4ee
 
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
-  number: 1
+  number: 0
 
 requirements:
   host:
